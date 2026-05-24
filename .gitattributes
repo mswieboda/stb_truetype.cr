@@ -1,0 +1,16 @@
+# Set default behavior to handle line endings automatically.
+* text=auto eol=lf
+
+# Explicitly set LF for Crystal, C and configuration files
+*.cr text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.yml text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Denotate binary files
+*.obj binary
+*.o binary

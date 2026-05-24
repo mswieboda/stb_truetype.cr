@@ -1,0 +1,6 @@
+.DS_Store
+src/*.o
+lib/
+.shards/
+shard.lock
+build/

@@ -1,0 +1,8 @@
+name: stb_truetype
+version: 1.0.0
+authors:
+  - Matt Swieboda <mswieboda@users.noreply.github.com>
+
+crystal: ">= 1.0.0"
+
+license: MIT
